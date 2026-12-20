@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.DS_Store
+rendered/
+outputs/
+scores/
+models/
+Whisper Large-v3/
+BodEMODB/
+CASIA/
+EmoDB/
+*.wav
+*.flac
+*.mp3
+*.jsonl
+*.npz
+*.npy
+*.pt
+*.pth
+*.safetensors
+*.zip
+*.tar*
+*.csv
+!/results/*.csv
+.env
